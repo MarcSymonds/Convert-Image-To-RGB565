@@ -134,8 +134,7 @@ namespace ConvertImageTo565 {
 						fs.Write(commaSpace, 0, commaSpace.Length);
 
 					if (lineCount >= 20) {
-						fs.WriteByte(0x0D); // Carriage return	
-						fs.WriteByte(0x0A); // New line
+						fs.Write(lineBreak, 0, lineBreak.Length);
 						lineCount = 0;
 					}
 
