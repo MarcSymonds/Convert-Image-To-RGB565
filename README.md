@@ -22,5 +22,8 @@ const uint16_t imageData[] PROGMEM = {
 ```
 
 
+<img width="640" height="748" alt="GC9A01" src="https://github.com/user-attachments/assets/168fb6bb-d9cd-4d15-ad71-f2399e4106a1" />
+
+
 
 Note the App will only work on Windows because some of the system libraries aren't available on non-Windows systems.
